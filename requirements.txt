@@ -1,0 +1,14 @@
+# requirements.txt
+# MT5 Python auto-trading system dependencies
+
+# MT5 connector (Windows only)
+MetaTrader5>=5.0.45
+
+# Numeric and data processing
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Regime detection fallback support.
+# hmmlearn is optional: the system falls back safely when it is unavailable.
+scikit-learn>=1.3.0
